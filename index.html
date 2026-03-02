@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Webpage</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="Stylesheet" href="style.css">
+
+</head>
+<style>
+    #backToTopBtn {
+        display: none;
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 99;
+        border: none;
+        background-color: rgba(0, 0, 0, 0.6);
+        color: white;
+        cursor: pointer;
+        padding: 14px 18px;
+        border-radius: 50%;
+        font-size: 20px;
+        transition: 0.3s;
+    }
+
+    #backToTopBtn:hover {
+        background-color: #555;
+    }
+
+    @media (max-width: 600px) {
+        #backToTopBtn {
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 14px;
+            font-size: 16px;
+        }
+    }
+</style>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="Logo.jpg" alt="Infinity Furnitures Logo" height="100" width="100">
+        </div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Products">Products</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li><a href="#Help">Help</a></li>
+            <li><a href="#Contact" class="btn">Get In Touch</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="Hero" id="Home">
+        <div class="Hero-text">
+            <h1>OUR FURNITURE IS UNIQUE AND COZY!</h1>
+            <p>Premium furniture built for comfort, durability, and refined style.</p>
+        </div>
+    </section>
+
+
+    <section class="About" id="About">
+        <h2>ABOUT US</h2>
+        <p>At <strong>Infinity Furnitures</strong>, we provide professionally crafted furniture designed to elevate
+            any
+            interior.
+            Our collection blends modern style with durable craftsmanship, ensuring each piece offers long-lasting
+            performance, comfort, and refined aesthetics. We are committed to delivering premium quality that
+            transforms
+            your space into a warm, sophisticated, and welcoming environment.Welcome to Infinity Furnitures, where
+            timeless design meets exceptional craftsmanship. We are passionate about transforming spaces into
+            beautiful,
+            functional environments that reflect your personality and lifestyle.
+
+            At Infinity Furnitures, we believe that furniture is more than just objects it’s the heart of every home
+            and
+            workspace. Our collection features a curated range of modern and stylish pieces that blend comfort,
+            quality,
+            and innovation. From sleek living room sets to elegant dining solutions and versatile office furniture,
+            each
+            item is thoughtfully crafted with attention to detail and durability.
+
+            Our journey began with a simple mission: to bring premium furniture that inspires and elevates everyday
+            living. We partner with skilled artisans and trusted manufacturers who share our commitment to
+            excellence,
+            sustainability, and thoughtful design.
+
+            Whether you are furnishing your first home, redesigning a room, or seeking that standout piece, Infinity
+            Furnitures is here to help you create spaces you’ll love. We pride ourselves on offering personalized
+            service, expert guidance, and a seamless experience from selection to delivery.
+
+
+        </p>
+    </section>
+
+
+
+    <section id="Products">
+        <nav class="collection-nav">
+            <a href="#sofas">Sofas</a>
+            <a href="#tv-consoles">TV Consoles</a>
+            <a href="#bed-frames">Bed Frames</a>
+            <a href="#vanity-stands">Vanity Stands</a>
+            <a href="#wardrobes">Wardrobes</a>
+            <a href="#center-tables">Center Tables</a>
+        </nav>
+
+    </section>
+
+
+    <section class="collection" id="sofas">
+        <h2>Sofas Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="sofa1.jpg" alt="Modern Sofa">
+                <div class="content">
+                    <h3>Modern Grey Sofa</h3>
+                    <p>Comfortable 3-seater sofa.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="Sofa8.webp" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>Modern Chaise Lounge Sofa Set</h3>
+                    <p>Designed for comfort, style, and versatile lounging.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="Sofa3.jpg" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>Loveseat sofa</h3>
+                    <p>Fabric with a floral pattern in neutral brown tones, giving it a cozy and vintage feel.</p>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="Sofa4.webp" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>Barrel chair</h3>
+                    <p>Modern, contemporary, slightly mid-century vibe.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="Sofa5.jpeg" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>L-Shaped Sectional Sofa</h3>
+                    <p>Modern L-shaped sofa with chaise, built for comfort and clean contemporary style.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="Sofa6.jpeg" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>Modern Chaise Lounge Sofa Set</h3>
+                    <p>Designed for comfort, style, and versatile lounging.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="Sofa7.webp" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>Curved Sofa</h3>
+                    <p>Its smooth rounded silhouette creates a soft, elegant statement.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="sofa2.jpg" alt="Luxury Sofa">
+                <div class="content">
+                    <h3>Chesterfield-Inspired Glam Sofa</h3>
+                    <p>This is a modern Chesterfield-style sofa with glam accents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection" id="tv-consoles">
+        <h2>TV Console Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="tv8 (1).jpeg" alt="Wood TV Console">
+                <div class="content">
+                    <h3>Wooden TV Console</h3>
+                    <p>Modern fluted panel design.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8 (2).jpeg" alt="Floating TV Unit">
+                <div class="content">
+                    <h3>Floating TV Unit</h3>
+                    <p>Minimalist wall-mounted console.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8 (3).jpeg" alt="Mid-Century TV Stand">
+                <div class="content">
+                    <h3>Mid-Century TV Stand</h3>
+                    <p>Retro-inspired design with storage.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8 (4).jpeg" alt="Industrial TV Console">
+                <div class="content">
+                    <h3>Industrial TV Console</h3>
+                    <p>Metal and wood construction.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8 (5).jpeg" alt="Scandinavian TV Stand">
+                <div class="content">
+                    <h3>Scandinavian TV Stand</h3>
+                    <p>Light wood and clean lines.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8 (6).jpeg" alt="Contemporary TV Console">
+                <div class="content">
+                    <h3>Contemporary TV Console</h3>
+                    <p>Sleek design with glossy finish.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8 (7).jpeg" alt="Rustic TV Stand">
+                <div class="content">
+                    <h3>modern floating (wall-mounted) TV console with a feature panel.</h3>
+                    <p>A sleek wall-mounted TV console with handleless white cabinets</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tv8.jpeg" alt="Modern TV Console">
+                <div class="content">
+                    <h3>Modern TV Console</h3>
+                    <p>Clean lines with ample storage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection" id="bed-frames">
+        <h2>Bed Frames Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="bed2.jpeg" alt="Modern Bed Frame">
+                <div class="content">
+                    <h3>Modern Platform Bed</h3>
+                    <p>Sleek wooden frame with minimalist design.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="bed4.jpeg" alt="Upholstered Bed">
+                <div class="content">
+                    <h3>Upholstered Queen Bed</h3>
+                    <p>Soft padded headboard for added comfort.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="bed1.jpeg" alt="Storage Bed">
+                <div class="content">
+                    <h3>modern upholstered platform bed with an extended frame</h3>
+                    <p>Designed for both comfort and strong visual presence.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="bed5 (2).jpg" alt="Storage Bed">
+                <div class="content">
+                    <h3>Storage Bed Frame</h3>
+                    <p>Built-in drawers for smart organization.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="Bed5.jpg" alt="Storage Bed">
+                <div class="content">
+                    <h3>Storage Bed Frame</h3>
+                    <p>Built-in drawers for smart organization.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="Bed6.jpeg" alt="Storage Bed">
+                <div class="content">
+                    <h3>Storage Bed Frame</h3>
+                    <p>Built-in drawers for smart organization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection" id="vanity-stands">
+        <h2>Vanity Stand Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="vs7 (7).jpeg" alt="Modern Vanity Stand">
+                <div class="content">
+                    <h3>Modern Vanity Stand</h3>
+                    <p>Elegant design with spacious drawers and mirror.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="vs7 (2).jpeg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="vs7 (3).jpeg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="vs7 (4).jpeg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="vs7 (5).jpeg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="vs7 (6).jpeg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="vs7 (1).jpeg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="vs9.jpg" alt="Luxury Vanity Table">
+                <div class="content">
+                    <h3>Luxury Vanity Table</h3>
+                    <p>Stylish finish with smart storage compartments.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="collection" id="wardrobes">
+        <h2>Wardrobe Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="W2 (1).jpeg" alt="Sliding Door Wardrobe">
+                <div class="content">
+                    <h3>Sliding Door Wardrobe</h3>
+                    <p>Spacious interior with modern sliding panels.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="W2 (2).jpeg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="W5 (3).jpeg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="W2 (1).jpg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="W5 (1).jpeg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="W7 (1).jpeg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="W7 (2).jpeg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="W5 (2).jpeg" alt="Classic Wooden Wardrobe">
+                <div class="content">
+                    <h3>Classic Wooden Wardrobe</h3>
+                    <p>Timeless design with multiple storage sections.</p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <section class="collection" id="center-tables">
+        <h2>Center Table Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="C4 (1).jpeg" alt="Modern Center Table">
+                <div class="content">
+                    <h3>Modern Center Table</h3>
+                    <p>Sleek finish perfect for contemporary spaces.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C4 (2).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C4 (3).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C9 (5).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C9 (1).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C9 (2).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C9 (3).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C9 (4).jpeg" alt="Glass Top Coffee Table">
+                <div class="content">
+                    <h3>Glass Top Coffee Table</h3>
+                    <p>Elegant design with sturdy wooden base.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <section class="help" id="Help">
+        <h2>Need Help?</h2>
+        <p>
+            At <strong>Infinity Furnitures</strong>, we aim to make your shopping experience easy and enjoyable.
+            Browse our furniture collections using the navigation menu, view detailed product information,
+            and add your favorite items to the cart.<br> If you need assistance or have questions, please
+            contact
+            us through our Contact page. We’re here to help you create the perfect living space.
+        </p>
+    </section>
+
+    <section class="contact" id="Contact">
+        <h2>Contact Us</h2>
+        <p>
+            We’d love to hear from you! If you have any questions about our furniture,
+            need assistance, or want more information,<br> feel free to reach out to us.
+        </p><br>
+
+        <div class="contact-details">
+            <p>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:holluwa101@gmail.com">
+                 holluwa101@gmail.com
+                </a>
+            </p>
+            <p>
+                <i class="fas fa-phone"></i>
+                <a href="tel:+2347050239306">+234 705 023 9306</a>
+            </p>
+            <p>
+                <i class="fas fa-location-dot"></i>
+                <a href="https://maps.google.com/?q=16, ogunbekun Street Ladilak Bariga,Lagos" target="_blank">
+                16, ogunbekun Street Ladilak Bariga,Lagos
+                </a>
+            </p>
+        </div>
+    </section>
+
+
+    <footer class="contact">
+        <div>
+            <h3>Infinity Furnitures</h3>
+            <p>Premium comfort. Timeless design.</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#Home">Home</a><br>
+            <a href="#Products">Products</a><br>
+            <a href="#Contact">Contact</a>
+        </div>
+
+        <div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/tobi_x442?igsh=dHFrODgyczYzb3I3" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/2347050239306" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <button id="backToTopBtn" title="Go to top">↑</button>
+
+            <script src="script.js"></script>
+            <script>
+                const backToTopBtn = document.getElementById("backToTopBtn");
+
+                window.onscroll = function () {
+                    if (document.documentElement.scrollTop > 200) {
+                        backToTopBtn.style.display = "block";
+                    } else {
+                        backToTopBtn.style.display = "none";
+                    }
+                };
+
+                backToTopBtn.onclick = function () {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                };
+            </script>
+</body>
+
+</html>
